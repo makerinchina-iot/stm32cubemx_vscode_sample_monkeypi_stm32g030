@@ -1,0 +1,1 @@
+# stm32cubemx_vscode_sample_monkeypi_stm32g030
