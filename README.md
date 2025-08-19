@@ -1,1 +1,1 @@
-# stm32cubemx_vscode_sample_monkeypi_stm32g030
+# MonkeyPi STM32G030 Tutorial on VSCode and STM32CubeMX
